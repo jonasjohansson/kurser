@@ -1,12 +1,12 @@
 {
+  "tov-2027-01-30": {
+    "capacity": 6,
+    "booked": 1,
+    "remaining": 5
+  },
   "tuft-2026-11-14": {
     "capacity": 6,
     "booked": 6,
     "remaining": 0
-  },
-  "tov-2027-01-30": {
-    "capacity": 6,
-    "booked": 0,
-    "remaining": 6
   }
 }
